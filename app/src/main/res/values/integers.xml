@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Valor máximo de cada poder (el mínimo siempre es 0).
+         Los usan MainActivity, para sortearlos, y fragment_avatar.xml, para las barras. -->
+    <integer name="max_vida">100</integer>
+    <integer name="max_magia">10</integer>
+    <integer name="max_fuerza">20</integer>
+    <integer name="max_velocidad">5</integer>
+</resources>
