@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Títulos: "Mi Avatar" y "Crea tu avatar" -->
+    <style name="Titulo">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primario</item>
+        <item name="android:fontFamily">serif</item>          <!-- letra con remates, de aire medieval -->
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- HERENCIA POR EL NOMBRE: "Titulo.Nombre" hereda de "Titulo"
+         y solo cambia o añade estas propiedades -->
+    <style name="Titulo.Nombre">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/secundario</item>
+    </style>
+
+    <!-- Subtítulo: "Poderes" -->
+    <style name="Titulo.Seccion">
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Texto normal -->
+    <style name="TextoNormal">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/texto_principal</item>
+    </style>
+
+    <!-- Texto de ayuda: hereda de TextoNormal y cambia el color -->
+    <style name="TextoNormal.Secundario">
+        <item name="android:textColor">@color/texto_secundario</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Nombre de cada poder: "Vida", "Magia"... -->
+    <style name="TextoNormal.Poder">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- HERENCIA CON parent: los estilos de Android (Material) se heredan con parent -->
+    <!-- Barras de los poderes -->
+    <style name="BarraPoder" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackThickness">10dp</item>              <!-- grosor -->
+        <item name="trackCornerRadius">5dp</item>            <!-- extremos redondeados -->
+        <item name="trackColor">@color/barra_fondo</item>    <!-- color de la parte vacía -->
+    </style>
+
+    <!-- Botones. El tema se lo aplica a cada botón (materialButtonStyle) -->
+    <style name="BotonAvatar" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primario</item>
+        <item name="android:textColor">@color/texto_boton</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minWidth">160dp</item>
+    </style>
+
+    <!-- Tema de los diálogos. Lo usa el tema de la app (materialAlertDialogTheme) -->
+    <style name="TemaDialogo" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/primario</item>     <!-- botones y círculos de las opciones -->
+        <item name="materialAlertDialogTitleTextStyle">@style/TituloDialogo</item>
+    </style>
+
+    <!-- Título de los diálogos -->
+    <style name="TituloDialogo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textColor">@color/primario</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
