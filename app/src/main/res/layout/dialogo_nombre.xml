@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Diseño PROPIO del diálogo del nombre: solo un cuadro de texto.
+     El título y los botones los pone el diálogo desde Java. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <!-- hint = el texto interno gris que desaparece al escribir.
+         textCapWords = la primera letra de cada palabra en mayúscula.
+         maxLength = como mucho 20 caracteres. -->
+    <EditText
+        android:id="@+id/etNombre"
+        style="@style/TextoNormal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/dialogo_nombre_hint"
+        android:importantForAutofill="no"
+        android:inputType="textPersonName|textCapWords"
+        android:maxLength="20"
+        android:minHeight="48dp" />
+</LinearLayout>
