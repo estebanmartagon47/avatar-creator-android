@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- De la plantilla -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de Mi Avatar (formato #AARRGGBB: AA = opacidad) -->
+    <color name="pergamino">#FFFBF3E4</color>         <!-- fondo de las pantallas -->
+    <color name="tarjeta">#FFFFFBF4</color>           <!-- fondo de la tarjeta del avatar -->
+    <color name="dorado">#FFD9B44A</color>            <!-- borde de la tarjeta -->
+    <color name="primario">#FF2F5D50</color>          <!-- verde bosque: botones, títulos, barra de estado -->
+    <color name="secundario">#FF8C3B2E</color>        <!-- granate: detalles -->
+    <color name="texto_principal">#FF3A2A20</color>   <!-- marrón oscuro: textos normales -->
+    <color name="texto_secundario">#FF6B5B4E</color>  <!-- marrón grisáceo: textos de ayuda -->
+    <color name="texto_boton">#FFFFFFFF</color>       <!-- blanco: texto de los botones -->
+
+    <!-- Un color para la barra de cada poder -->
+    <color name="poder_vida">#FFC0392B</color>        <!-- rojo -->
+    <color name="poder_magia">#FF6C4AB6</color>       <!-- morado -->
+    <color name="poder_fuerza">#FFD35400</color>      <!-- naranja -->
+    <color name="poder_velocidad">#FF2E86C1</color>   <!-- azul -->
+    <color name="barra_fondo">#FFE8DCC8</color>       <!-- parte vacía de las barras -->
 </resources>
