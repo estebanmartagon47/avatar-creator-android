@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fragmento del AVATAR. Los textos, las imágenes y las barras están vacíos:
+     los rellena AvatarFragment.java con los datos del Bundle.
+     ScrollView = se puede desplazar si no cabe (por ejemplo, con el móvil en horizontal). -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AvatarFragment">
+
+    <!-- Tarjeta con fondo y borde dorado (drawable fondo_tarjeta.xml) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:background="@drawable/fondo_tarjeta"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nombre del personaje -->
+        <TextView
+            android:id="@+id/tvNombre"
+            style="@style/Titulo.Nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- "Mujer · Elfo · Arquero" -->
+        <TextView
+            android:id="@+id/tvDatos"
+            style="@style/TextoNormal.Secundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <!-- EL AVATAR: dos imágenes vectoriales UNA ENCIMA DE OTRA.
+             En un FrameLayout los hijos se apilan: el último queda delante.
+             tools:src = imagen de ejemplo solo para el diseñador; no llega a la app. -->
+        <FrameLayout
+            android:layout_width="180dp"
+            android:layout_height="225dp"
+            android:layout_marginTop="8dp">
+
+            <!-- Abajo: el personaje según especie y sexo -->
+            <ImageView
+                android:id="@+id/ivBase"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/descripcion_avatar"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/base_humano_hombre" />
+
+            <!-- Encima: los objetos de la profesión. Es decorativa para el lector de pantalla
+                 (la descripción ya la lleva ivBase) -->
+            <ImageView
+                android:id="@+id/ivProfesion"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/capa_mago" />
+        </FrameLayout>
+
+        <!-- Subtítulo "Poderes" -->
+        <TextView
+            style="@style/Titulo.Seccion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/titulo_poderes" />
+
+        <!-- Cada poder: android:max sale de integers.xml y el color, de colors.xml -->
+        <!-- Fila de la vida: nombre, barra y valor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/TextoNormal.Poder"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="@string/poder_vida" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/barraVida"
+                style="@style/BarraPoder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="@integer/max_vida"
+                app:indicatorColor="@color/poder_vida" />
+
+            <TextView
+                android:id="@+id/tvVida"
+                style="@style/TextoNormal"
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- Fila de la magia: nombre, barra y valor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/TextoNormal.Poder"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="@string/poder_magia" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/barraMagia"
+                style="@style/BarraPoder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="@integer/max_magia"
+                app:indicatorColor="@color/poder_magia" />
+
+            <TextView
+                android:id="@+id/tvMagia"
+                style="@style/TextoNormal"
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- Fila de la fuerza: nombre, barra y valor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/TextoNormal.Poder"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="@string/poder_fuerza" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/barraFuerza"
+                style="@style/BarraPoder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="@integer/max_fuerza"
+                app:indicatorColor="@color/poder_fuerza" />
+
+            <TextView
+                android:id="@+id/tvFuerza"
+                style="@style/TextoNormal"
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:gravity="end" />
+        </LinearLayout>
+
+        <!-- Fila de la velocidad: nombre, barra y valor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/TextoNormal.Poder"
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="@string/poder_velocidad" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/barraVelocidad"
+                style="@style/BarraPoder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:max="@integer/max_velocidad"
+                app:indicatorColor="@color/poder_velocidad" />
+
+            <TextView
+                android:id="@+id/tvVelocidad"
+                style="@style/TextoNormal"
+                android:layout_width="72dp"
+                android:layout_height="wrap_content"
+                android:gravity="end" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
