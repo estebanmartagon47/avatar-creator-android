@@ -1,3 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Nombre de la app (lo usa el Manifest) -->
     <string name="app_name">Mi Avatar</string>
+
+    <!-- Pantalla principal y bienvenida -->
+    <string name="reiniciar">Reiniciar</string>
+    <string name="bienvenida_titulo">Crea tu avatar</string>
+    <string name="bienvenida_texto">Responde a cuatro preguntas y descubre tu personaje y sus poderes.</string>
+    <string name="descripcion_bienvenida">Varita mágica</string>
+
+    <!-- Diálogos -->
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="dialogo_nombre_titulo">¿Cómo te llamas?</string>
+    <string name="dialogo_nombre_hint">Escribe aquí tu nombre</string>
+    <string name="dialogo_sexo_titulo">Elige el sexo</string>
+    <string name="dialogo_especie_titulo">Elige la especie</string>
+    <string name="dialogo_profesion_titulo">Elige la profesión</string>
+
+    <!-- Mensajes (Toast) -->
+    <string name="error_nombre">Tienes que escribir un nombre</string>
+    <string name="creacion_cancelada">Has cancelado la creación del avatar</string>
+
+    <!-- Avatar. %1$s, %2$s y %3$s = huecos numerados de texto -->
+    <string name="avatar_datos">%1$s · %2$s · %3$s</string>
+    <string name="descripcion_avatar">Imagen del avatar</string>
+    <string name="titulo_poderes">Poderes</string>
+    <string name="poder_vida">Vida</string>
+    <string name="poder_magia">Magia</string>
+    <string name="poder_fuerza">Fuerza</string>
+    <string name="poder_velocidad">Velocidad</string>
+    <!-- %1$d = valor que ha tocado, %2$d = máximo. Ejemplo: "73 / 100" -->
+    <string name="valor_poder">%1$d / %2$d</string>
+
+    <!-- Opciones de los diálogos. El ORDEN importa: la posición 0 es la primera
+         y coincide con el orden de las imágenes en AvatarFragment.java -->
+    <string-array name="sexos">
+        <item>Hombre</item>     <!-- 0 -->
+        <item>Mujer</item>      <!-- 1 -->
+    </string-array>
+    <string-array name="especies">
+        <item>Elfo</item>       <!-- 0 -->
+        <item>Enano</item>      <!-- 1 -->
+        <item>Hobbit</item>     <!-- 2 -->
+        <item>Humano</item>     <!-- 3 -->
+    </string-array>
+    <string-array name="profesiones">
+        <item>Arquero</item>    <!-- 0 -->
+        <item>Guerrero</item>   <!-- 1 -->
+        <item>Mago</item>       <!-- 2 -->
+        <item>Herrero</item>    <!-- 3 -->
+        <item>Minero</item>     <!-- 4 -->
+    </string-array>
 </resources>
